@@ -1,0 +1,16 @@
+title: Abben's security notes
+author: Abben
+description: >-
+  Defensive security write-ups from building and running an online game:
+  server hardening, protocol audits, detection and lessons learned.
+# GitHub Pages builds this with Jekyll and the minima theme; nothing to install.
+theme: minima
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+permalink: /:year/:month/:title/
+markdown: kramdown
+header_pages:
+  - about.md
+exclude:
+  - README.md
