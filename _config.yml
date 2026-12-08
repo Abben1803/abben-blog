@@ -3,6 +3,9 @@ author: Abben
 description: >-
   Defensive security write-ups from building and running an online game:
   server hardening, protocol audits, detection and lessons learned.
+# The repository is "abben-blog", so the site lives under /abben-blog/
+url: https://abben1803.github.io
+baseurl: /abben-blog
 # GitHub Pages builds this with Jekyll and the minima theme; nothing to install.
 theme: minima
 plugins:
